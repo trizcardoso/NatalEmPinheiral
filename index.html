@@ -307,7 +307,7 @@ function hud(){X.font='bold 8px Georgia';X.textBaseline='alphabetic';for(let i=0
    X.globalAlpha=.2;for(let i=0;i<3;i++)for(let x=0;x<VW;x+=4)R(x,10+i*8+Math.sin(x*.03+T*.6+i)*6,4,18,i==1?'#ff8ad8':'#6dffd0');X.globalAlpha=1;
    R(0,138,VW,42,'#dfe8ff');pine(60,150,1.6);pine(262,152,1.8);X.globalCompositeOperation='lighter';glow(160,120,60,'#ffb84a',.35);X.globalCompositeOperation='source-over';
    critter(150,152,1,false,T,FOX);critter(172,152,-1,false,T,RAB);heart(158,112+Math.sin(T*3)*2,'#ff5f8f');
-   X.font='bold 22px Georgia';txt('Feliz Natal, '+S.tgt,VW/2,44,'#ffc766','center');X.font='italic 10px Georgia';txt('Fim',VW/2,58,'#c8d8ff','center');
+   X.font='bold 22px Georgia';txt('Feliz Natal!',VW/2,44,'#ffc766','center');X.font='italic 10px Georgia';txt('Fim',VW/2,58,'#c8d8ff','center');
    X.font='8px Georgia';txt('Biscoitos 3 · Enfeites 5 · Cristais 4 · Lampiões 4 · Estrela 1 · Inimigos '+S.kills,VW/2,172,'#34408a','center');
    if(Math.sin(T*4)>0)txt(touch?'Toque para continuar passeando':'Pressione E para continuar passeando',VW/2,90,'#fff3dc','center')}}}
 /* ===== LOOP ===== */
